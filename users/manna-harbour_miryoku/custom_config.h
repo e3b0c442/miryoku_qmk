@@ -5,3 +5,9 @@
 
 #pragma once
 
+// QMK used to set MASTER_RIGHT for the Skeletyl with Pro Micro footprint
+// controllers, but no longer does. Keep it, so that USB still goes to the right
+// half. Without it the two halves are swapped.
+#if defined (KEYBOARD_bastardkb_skeletyl_promicro)
+  #define MASTER_RIGHT
+#endif
